@@ -1,0 +1,7 @@
+{
+  "pageTitle": "Products",
+  "cartCount": "2",
+  "productPrices": { "Sauce Labs Backpack": "$29.99", "Sauce Labs Bike Light": "$9.99" },
+  "totalPrice": "Total: $99.99",
+  "successMessage": "Thank you for your order!"
+}

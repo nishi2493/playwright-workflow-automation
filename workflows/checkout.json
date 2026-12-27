@@ -1,0 +1,8 @@
+[
+  { "step": "Verify cart still matches saved prices", "keyword": "verifySavedItems", "state": "cartPrices" },
+  { "step": "Generate customer first name", "keyword": "generateName", "save": "firstName" },
+  { "step": "Enter customer details", "keyword": "enterCustomer", "state": "firstName", "data": ["lastName", "postalCode"] },
+  { "step": "Verify total price", "keyword": "verifyTotal", "expected": "totalPrice", "continueOnFailure": true },
+  { "step": "Finish order", "keyword": "finishOrder" },
+  { "step": "Verify success message", "keyword": "verifySuccess", "expected": "successMessage" }
+]

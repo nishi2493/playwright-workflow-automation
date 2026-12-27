@@ -1,0 +1,5 @@
+[
+  { "step": "Open website", "keyword": "openApp" },
+  { "step": "Login", "keyword": "login", "data": ["username", "password"] },
+  { "step": "Verify products page", "keyword": "verifyTitle", "expected": "pageTitle" }
+]

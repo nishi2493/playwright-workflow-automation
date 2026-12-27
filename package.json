@@ -1,0 +1,16 @@
+{
+  "name": "playwright-workflow-automation",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Data-driven, keyword-driven Playwright framework with persistent test context",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report reports/html",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}

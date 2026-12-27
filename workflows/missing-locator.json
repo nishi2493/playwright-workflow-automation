@@ -1,0 +1,5 @@
+[
+  { "step": "Open website", "keyword": "openApp" },
+  { "step": "Finish order from the login page", "keyword": "finishOrder" },
+  { "step": "This step will not run", "keyword": "openCart" }
+]

@@ -1,0 +1,6 @@
+[
+  { "step": "Add products and save their prices", "keyword": "addProducts", "data": ["products"], "save": "cartPrices" },
+  { "step": "Verify cart count", "keyword": "verifyCartCount", "expected": "cartCount" },
+  { "step": "Open cart", "keyword": "openCart" },
+  { "step": "Verify cart items against expected data", "keyword": "verifyCartItems", "expected": "productPrices" }
+]

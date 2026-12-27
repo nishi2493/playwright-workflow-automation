@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Order two products end to end",
+    "workflows": [
+      "login",
+      "add-to-cart",
+      "checkout"
+    ],
+    "input": "checkout",
+    "expected": "checkout"
+  },
+  {
+    "name": "Negative - wrong total is reported",
+    "workflows": [
+      "login",
+      "add-to-cart",
+      "checkout"
+    ],
+    "input": "checkout",
+    "expected": "checkout-wrong",
+    "expectedFailure": {
+      "step": "Verify total price",
+      "error": "99.99"
+    }
+  },
+  {
+    "name": "Negative - missing locator is reported",
+    "workflows": [
+      "missing-locator"
+    ],
+    "input": "checkout",
+    "expected": "checkout",
+    "expectedFailure": {
+      "step": "Finish order from the login page",
+      "error": "Missing locator"
+    }
+  }
+]

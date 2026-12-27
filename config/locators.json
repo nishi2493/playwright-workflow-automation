@@ -1,0 +1,19 @@
+{
+  "login.username": ["[data-test='username']", "#user-name"],
+  "login.password": ["[data-test='password']", "#password"],
+  "login.button": ["[data-test='login-button']", "#login-button"],
+  "header.title": ["[data-test='title']"],
+  "header.cartBadge": ["[data-test='shopping-cart-badge']"],
+  "header.cartLink": ["[data-test='shopping-cart-link']"],
+  "product.card": ["[data-test='inventory-item']"],
+  "product.name": ["[data-test='inventory-item-name']"],
+  "product.price": ["[data-test='inventory-item-price']"],
+  "cart.checkout": ["[data-test='checkout']"],
+  "checkout.firstName": ["[data-test='firstName']"],
+  "checkout.lastName": ["[data-test='lastName']"],
+  "checkout.postalCode": ["[data-test='postalCode']"],
+  "checkout.continue": ["[data-test='continue']"],
+  "checkout.total": ["[data-test='total-label']"],
+  "checkout.finish": ["[data-test='finish']"],
+  "checkout.success": ["[data-test='complete-header']"]
+}
